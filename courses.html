@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="headerCSS.css">
+    <link rel="stylesheet" href="course.css">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link href='https://fonts.googleapis.com/css?family=Lato' rel='stylesheet' type='text/css'>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+
+    <style>
+        #screen-reader-button {
+            background-color: transparent;
+            border: 2px solid black;
+            border-radius: 50%;
+            width: 50px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        #screen-reader-button:hover {
+            background-color: black;
+            transform: scale(1.1);
+        }
+
+        #screen-reader-button i {
+            color: white;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="nav-logo" aria-label="Web Development Academy Logo"><i
+                    class="fa fa-graduation-cap"></i>&nbsp;WDA</a>
+            <ul class="nav-menu" aria-label="Main Navigation" style="font-size: 20px;;">
+                <li class="nav-item">
+                    <a href="./index.html" class="nav-link " accesskey="h" title="Go to Home Page (alt+h)">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" accesskey="c" title="Go to Courses (alt+c)">Courses</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"
+                        aria-haspopup="true">Pages&#9662;</a>
+                    <ul class="dropdown-menu fade-down m-0" aria-label="Dropdown Menu">
+                        <li><a href="./team.html" class="dropdown-item" accesskey="o" title="Go to Team (alt+o)">Our Team</a></li>
+                        <li><a href="./testimonial.html" class="dropdown-item" accesskey="t" title="Go to Testimonial (alt+t)">Testimonial</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="./contactUs.html" class="nav-link" accesskey="u" title="Go to Contact (alt+u)">Contact</a>
+                </li>
+                <li>
+                    <button id="themeToggle" class="toggle-button"  aria-label="dark/light mode">
+                        <span class="toggle-container"><i class="fas fa-moon" id="toggle-icon"></i></span>
+                    </button>
+                </li>
+                <li>
+                    <button id="screen-reader-button" aria-label="Activate Screen Reader"
+                        title="Click to activate screen reader">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger" aria-label="Toggle Navigation" role="button">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="image-container">
+        <img src="./img1.jpg" alt="img1" id="img1">
+    </div>
+
+    <div class="container-xxl py-5 category">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h1 class="mb-5"><b>ONLINE COURSES</b></h1>
+                <br>
+            </div>
+            <div class="row g-3">
+                <!-- First Row of 2 images -->
+                <div class="col-lg-6 col-md-6 wow zoomIn " data-wow-delay="0.1s">
+                    <a class="position-relative d-block overflow-hidden"
+                        href="https://www.coursera.org/search?query=web%20development%20courses">
+                        <img class="img-fluid" src="img/cat-1.jpg" alt="" style="width: 500px; height: 390px;border: 5px solid black;">
+                        <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="font-size:2rem; margin:2px; width:200px; height:100px;">
+                            <h5 class="m-0" style="font-size: 30px; font-weight: bold; color: black;">Web Development</h5>
+                            <small class="text-primary" style="color: black; font-size: 2rem;">100+ Courses</small>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-6 col-md-6 wow zoomIn " data-wow-delay="0.3s">
+                    <a class="position-relative d-block overflow-hidden"
+                        href="https://www.coursera.org/search?query=dbms%20courses">
+                        <img class="img-fluid" src="img/cat-2.jpg" alt="" style="width:600px;border: 5px solid black;">
+                        <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="font-size:3rem; margin:2px; width:200px; height:100px; font-family: Arial, Helvetica, sans-serif;">
+                            <h5 class="m-0" style="font-size: 30px; font-weight: bold; color: black;">DBMS</h5>
+                            <small class="text-primary" style="color: black; font-size: 2rem;">30+ Courses</small>
+                        </div>
+                    </a>
+                </div>
+
+    
+                <!-- Second Row of 2 images -->
+                <div class="col-lg-6 col-md-6 wow zoomIn" data-wow-delay="0.5s">
+                    <a class="position-relative d-block overflow-hidden"
+                        href=https://www.coursera.org/programs/manipal-education-tguaf/professional-certificates/meta-front-end-developer>
+                        <img class="img-fluid" src="img/cat-3.jpg" alt="" style="width: 500px;border: 5px solid black;">
+                        <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="font-size:2rem; margin:2px; width:200px; height:140px;">
+                            <h5 class="m-0" style="font-size: 30px; font-weight: bold; color: black;">Front End Development</h5>
+                            <small class="text-primary" style="color: black; font-size: 2rem;">100+ Courses</small>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-6 col-md-6 wow zoomIn" data-wow-delay="0.7s" >
+                    <a class="position-relative d-block overflow-hidden"
+                        href="https://www.coursera.org/search?query=fluid%20dynamics%20courses">
+                        <img class="img-fluid" src="img/cat-4.jpg" alt="" style="height:350px; width:550px; border: 5px solid black;">
+                        <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="font-size:2rem; margin:2px; width:200px; height:100px;">
+                            <h5 class="m-0" style="font-size: 30px; font-weight: bold; color: black;">Fluid Dynamics</h5>
+                            <small class="text-primary" style="color: black; font-size: 2rem;">10 Courses</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories end -->
+
+
+    <!-- Courses Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+               
+                <h1 class="mb-5"><b>OFFLINE COURSES</b></h1>
+            </div>
+            <div class="row g-4 justify-content-center" style="display: inline; width: 200%;">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="./study3.jpg" alt="" style="width: 100%;">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                        
+                                <a href="./form2.html" class="flex-shrink-0 btn btn-sm btn-primary px-3" style="border-radius: 30px 30px 30px 0; align-items:center;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-4">Google Data Analytics</h3>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie text-primary me-2"></i>Sofia Rossi</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock text-primary me-2"></i>18 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user text-primary me-2"></i>200 Students</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s" style="display: inline; height: 100%;">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="img/course-2.jpg" alt="" style="width: 100%;">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="./form2.html" class="flex-shrink-0 btn btn-sm btn-primary px-3" style="border-radius: 30px 30px 30px 0;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-4">Meta Social Marketing </h3>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie text-primary me-2"></i>Anton Voroniuk</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock text-primary me-2"></i>13 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user text-primary me-2"></i>90 Students</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s" style="display: inline; height:100%;">
+                    <div class="course-item bg-light" style="height: 50%;">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="./study2.jpg" alt="" style="width: 100%;">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="./form2.html" class="flex-shrink-0 btn btn-sm btn-primary px-3" style="border-radius: 10px 30px 30px 10px;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-4">AI For Everyone</h3>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie text-primary me-2"></i>Alfonso</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock text-primary me-2"></i>6 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user text-primary me-2"></i>110 Students</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Courses End -->
+
+    <!-- Footer Start -->
+    <div class="footer bg-dark text-light pt-5 mt-5">
+        <div class="container-fluid con">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 quick-links">
+                    <h4 class="text-white mb-3">Quick Links</h4>
+                    <a class="btn btn-link text-light" href="./index.html">About Us</a>
+                    <a class="btn btn-link text-light" href="./contactUs.html">Contact Us</a>
+                    <a class="btn btn-link text-light" href="./Privacy_Policy.pdf" target="_blank">Privacy Policy</a>
+                    <a class="btn btn-link text-light" href="./Terms_and_Conditions.pdf" target="_blank">Terms & Conditions</a>
+                    <a class="btn btn-link text-light" href="./contactUs.html">FAQs & Help</a>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="text-white mb-3">Contact</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3" style="margin-right: 0.5em;"></i>Manipal Karnataka India</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3" style="margin-right: 0.5em;"></i>+91 8764560982</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3" style="margin-right: 0.5em;"></i>info@wda.com</p>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="text-white mb-3">Newsletter</h4>
+                    <p>Sign up for our newsletter.</p>
+                    <input class="form-control border-0" type="text" placeholder="Your email" accesskey="p" title="To signup(alt+p)">
+                    <button type="button" class="btn btn-primary mt-2" onclick="validateEmail()">Sign Up</button>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="text-white mb-3">Follow Us</h4>
+                    <div class="d-flex">
+                        <a class="btn btn-outline-light me-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light me-2" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div><br><br>
+            <div class="row mt-4" style="display: flex; justify-content: center; align-items: center; ">
+                <div class="col text-center" >
+                    &copy; <a class="text-light" href="#">WDA</a>, All Right Reserved.
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+    
+    <script src="headerScript.js"></script>
+    <script src="homeScript.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/owl.carousel/1.3.3/owl.carousel.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+    <script>
+        let isSpeaking = false;
+        let speech = new SpeechSynthesisUtterance();
+
+        document.getElementById('screen-reader-button').addEventListener('click', function () {
+            const sectionsToRead = document.querySelectorAll('h1, h2, p');
+            let textToRead = '';
+
+            sectionsToRead.forEach(section => {
+                textToRead += section.innerText + ' ';
+            });
+
+            if (isSpeaking) {
+                window.speechSynthesis.cancel();
+                isSpeaking = false;
+            } else {
+                speech.text = textToRead;
+                window.speechSynthesis.speak(speech);
+                isSpeaking = true;
+
+                speech.onend = function () {
+                    isSpeaking = false;
+                };
+            }
+        });
+    </script>
+    </body>
+    
+    </html>
